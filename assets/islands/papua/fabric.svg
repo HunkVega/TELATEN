@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="fabric-papua-title fabric-papua-desc">
+  <title id="fabric-papua-title">Papua practice-pattern weave study (project-generated)</title>
+  <desc id="fabric-papua-desc">Project-generated geometric practice pattern; not a Papua textile artifact, not a historical or ceremonial textile.</desc>
+  <metadata>SIAP-NDAN project-generated original; not a historical artifact.</metadata>
+  <rect x="0" y="0" width="640" height="240" fill="#D89B2B"/>
+  <rect x="0" y="0" width="640" height="28" fill="#3F6B4A"/>
+  <rect x="0" y="212" width="640" height="28" fill="#3F6B4A"/>
+  <rect x="0" y="38" width="640" height="8" fill="#173E5A"/>
+  <rect x="0" y="194" width="640" height="8" fill="#2F1B14"/>
+  <rect x="12" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="92" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="172" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="252" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="332" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="412" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="492" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <rect x="572" y="52" width="8" height="136" fill="#9C2E2A"/>
+  <polygon points="52,78 88,120 52,162 16,120" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M24 120 L52 86 L80 120" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M24 120 L52 154 L80 120" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="138,66 168,112 138,158 108,112" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M116 112 L138 74 L160 112" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M116 112 L138 150 L160 112" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="206,90 242,128 206,166 170,128" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M178 128 L206 98 L234 128" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M178 128 L206 158 L234 128" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="292,78 322,120 292,162 262,120" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M270 120 L292 86 L314 120" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M270 120 L292 154 L314 120" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="378,66 414,112 378,158 342,112" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M350 112 L378 74 L406 112" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M350 112 L378 150 L406 112" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="446,90 476,128 446,166 416,128" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M424 128 L446 98 L468 128" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M424 128 L446 158 L468 128" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="532,78 568,120 532,162 496,120" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M504 120 L532 86 L560 120" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M504 120 L532 154 L560 120" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="618,66 648,112 618,158 588,112" fill="#F3E7CF" stroke="#9C2E2A" stroke-width="4"/>
+  <path d="M596 112 L618 74 L640 112" fill="none" stroke="#173E5A" stroke-width="4"/>
+  <path d="M596 112 L618 150 L640 112" fill="none" stroke="#2F1B14" stroke-width="4"/>
+</svg>

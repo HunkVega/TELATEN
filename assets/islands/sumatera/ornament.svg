@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="ornament-sumatera-title ornament-sumatera-desc">
+  <title id="ornament-sumatera-title">Sumatera project-generated geometric ornament</title>
+  <desc id="ornament-sumatera-desc">Project-generated geometric border motif; not a historical artifact or sacred symbol.</desc>
+  <metadata>SIAP-NDAN project-generated original; not a historical artifact.</metadata>
+  <rect x="16" y="16" width="224" height="224" fill="none" stroke="#4A1745" stroke-width="10"/>
+  <rect x="30" y="30" width="196" height="196" fill="none" stroke="#2F1B14" stroke-width="4"/>
+  <polygon points="42,28 56,42 42,56 28,42" fill="#E8B84B"/>
+  <polygon points="214,28 228,42 214,56 200,42" fill="#E8B84B"/>
+  <polygon points="42,200 56,214 42,228 28,214" fill="#E8B84B"/>
+  <polygon points="214,200 228,214 214,228 200,214" fill="#E8B84B"/>
+  <polygon points="128,40 156,58 128,76 100,58" fill="#9C2E2A" stroke="#7A4A2B" stroke-width="4"/>
+  <polygon points="128,180 156,198 128,216 100,198" fill="#9C2E2A" stroke="#7A4A2B" stroke-width="4"/>
+  <polygon points="128,88 168,128 128,168 88,128" fill="#F3E7CF" stroke="#4A1745" stroke-width="8"/>
+  <polygon points="128,106 150,128 128,150 106,128" fill="#7A4A2B" stroke="#2F1B14" stroke-width="4"/>
+  <path d="M54 128 L80 120 L106 128 M150 128 L176 136 L202 128" fill="none" stroke="#E8B84B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

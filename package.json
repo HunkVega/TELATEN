@@ -1,0 +1,11 @@
+{
+  "name": "gedogan-the-art-of-weaving",
+  "version": "0.1.0-vertical-slice",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 2D educational web game about the traditional Gedogan loom.",
+  "scripts": {
+    "test": "node --test tests",
+    "serve": "python -m http.server 8765 --directory ."
+  }
+}

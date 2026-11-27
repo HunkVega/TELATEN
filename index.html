@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#37586A">
+  <meta name="description" content="GEDOGAN: game edukasi tenun BudayaGo. Gerakkan alat tenun, hasilkan satu baris kain.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20fill='%23EDE7DA'/%3E%3Cpath%20d='M12%208v48M24%208v48M36%208v48M48%208v48M8%2032h48'%20stroke='%2337586A'%20stroke-width='4'/%3E%3C/svg%3E">
+  <title>GEDOGAN: Studio Menenun</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Lewati ke permainan</a>
+
+  <div id="cultural-backdrop" aria-hidden="true" data-atmosphere="map" data-mobile="false">
+    <div class="culture-layer atmosphere"></div>
+    <div class="culture-layer distant">
+      <img class="culture-image wayang-image" src="assets/cultural/wayang-naga.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </div>
+    <div class="culture-layer midground">
+      <img class="culture-image rumah-image" src="assets/cultural/rumah-gadang.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </div>
+    <div class="culture-layer threads">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="culture-layer vignette"></div>
+  </div>
+
+  <div id="culture-intro" aria-hidden="true">
+    <span class="intro-stage stage-atmosphere" data-stage="atmosphere"></span>
+    <span class="intro-stage stage-wayang" data-stage="wayang"></span>
+    <span class="intro-stage stage-thread" data-stage="thread"></span>
+    <span class="intro-stage stage-frame" data-stage="frame"></span>
+    <span class="intro-stage stage-controls" data-stage="controls"></span>
+  </div>
+  <div id="header-fade" aria-hidden="true"></div>
+
+  <main id="app">
+    <section id="screen-map" class="screen active map-screen">
+      <div class="map-stage-wrap">
+        <header class="map-top">
+          <div class="brand">
+            <svg class="loom-mark" viewBox="0 0 72 72" aria-hidden="true">
+              <path d="M12 8v56M24 8v56M36 8v56M48 8v56M60 8v56" class="warp"></path>
+              <path d="M8 36h56" class="weft"></path>
+            </svg>
+            <div>
+              <p class="brand-name">BUDAYA GO</p>
+              <p class="brand-sub">Peta Tenun Nusantara</p>
+            </div>
+          </div>
+          <div class="map-tools">
+            <button id="btn-map-help" type="button" class="quiet" data-sound="open">Cara main</button>
+            <button id="btn-map-encyclopedia" type="button" class="quiet" data-sound="open">Nama alat</button>
+            <div class="settings" aria-label="Pengaturan suara">
+              <label for="setting-mute">Suara</label>
+              <input id="setting-mute" type="checkbox">
+              <label for="setting-volume">Volume</label>
+              <input id="setting-volume" type="range" min="0" max="100" value="50">
+            </div>
+          </div>
+        </header>
+
+        <div class="map-intro">
+          <p class="kicker">Peta Tenun Nusantara</p>
+          <h1>Pilih pulau, baca kainnya, lalu menenun.</h1>
+          <p class="map-lede">Pilih kain daerah, tentukan warna dasar, lalu lihat motifnya terbentuk setiap kali benang ditenun. Papua memakai pola latihan, bukan tekstil Papua.</p>
+        </div>
+
+        <div id="map-stage" class="map-stage" aria-label="Peta Indonesia dengan delapan pulau yang bisa dipilih">
+          <img id="map-backdrop" class="map-backdrop" src="assets/islands/indonesia.svg" width="1200" height="720" alt="" aria-hidden="true" fetchpriority="high">
+          <img class="culture-image batik-image map-batik" src="assets/cultural/batik-sekalianan.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <div id="map-islands" class="map-islands" role="group" aria-label="Pilihan pulau"></div>
+          <div id="map-hover-label" class="map-hover-label" aria-hidden="true"></div>
+        </div>
+
+        <p class="map-source">Peta berlisensi terbuka. Gambar kain berasal dari aset lokal pengguna; sumber dan izin gambarnya belum terverifikasi. <a href="./documentation/ASSET_CREDITS.md">Kredit aset</a>. Simulasi disederhanakan dan bukan rekaman lapangan.</p>
+      </div>
+
+      <section id="island-detail" class="island-detail hidden" aria-labelledby="detail-title">
+        <div class="detail-head">
+          <button id="btn-detail-back" type="button" class="quiet" data-sound="none">Kembali ke peta</button>
+          <h2 id="detail-title" tabindex="-1">Pulau</h2>
+        </div>
+        <div class="detail-layout">
+          <div class="detail-left">
+            <div id="detail-media" class="detail-media"></div>
+            <p id="detail-status" class="detail-status" aria-live="polite"></p>
+            <div id="detail-credit" class="detail-credit" aria-live="polite"></div>
+          </div>
+          <div class="detail-right">
+            <fieldset id="quiz-form" class="quiz-form">
+              <legend>Kuis aset lokal</legend>
+              <div id="quiz-questions"></div>
+              <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <div class="detail-palette">
+              <h3 id="detail-palette-title">Palet benang</h3>
+              <div id="detail-swatches" class="detail-swatches" aria-labelledby="detail-palette-title"></div>
+            </div>
+            <button id="btn-start-island" type="button" class="primary large" data-sound="none" disabled>Mulai menenun dari pulau ini</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section id="screen-menu" class="screen hidden title-screen legacy-screen">
+      <div class="title-stage">
+        <header class="title-top">
+          <div class="brand">
+            <svg class="loom-mark" viewBox="0 0 72 72" aria-hidden="true">
+              <path d="M12 8v56M24 8v56M36 8v56M48 8v56M60 8v56" class="warp"></path>
+              <path d="M8 36h56" class="weft"></path>
+            </svg>
+            <div>
+              <p class="brand-name">BUDAYA GO</p>
+              <p class="brand-sub">Studio Menenun</p>
+            </div>
+          </div>
+          <div class="title-tools">
+            <button id="btn-pause-preview" type="button" class="mini-control" aria-pressed="false">Jeda animasi</button>
+          </div>
+        </header>
+
+        <div class="title-body">
+          <div class="title-copy">
+            <p class="kicker">Modul 01: Gedog / Gendong</p>
+            <h2 class="legacy-title">GEDOGAN</h2>
+            <p class="tagline">Tenun satu baris. Rasakan gerakannya.</p>
+            <div class="title-actions">
+              <button id="btn-start" type="button" class="primary large" data-sound="none">Mulai menenun</button>
+              <button id="btn-open-help" type="button" class="quiet" data-sound="open">Cara main</button>
+              <button id="btn-open-encyclopedia" type="button" class="quiet" data-sound="open">Nama alat</button>
+            </div>
+            <p class="save-note">Progres tersimpan di perangkat ini.</p>
+          </div>
+
+          <div class="live-stage" aria-label="Pratinjau alat tenun yang sedang bergerak">
+            <div class="live-label"><span class="live-dot" aria-hidden="true"></span> Alat langsung</div>
+            <canvas id="menu-loom-preview" width="1280" height="720" aria-label="Pratinjau alat tenun Gedogan"></canvas>
+            <p id="preview-caption" class="preview-caption">Tarik. Lintasi. Padatkan.</p>
+          </div>
+        </div>
+
+        <footer class="title-foot">
+          <div class="levels">
+            <h2>Jalur misi</h2>
+            <ol id="level-list" class="level-list" aria-label="Jalur misi menenun"></ol>
+          </div>
+          <p class="companion-note">Prinsip BudayaGo: tenun adalah pengetahuan hidup. Sumber dan batas simulasi tetap terlihat di dalam permainan.</p>
+          <p class="source-mini">Simulasi disederhanakan. Detail alat dapat berbeda tiap daerah. Rujukan: <code>RESEARCH_GEDOGAN.md</code>.</p>
+        </footer>
+      </div>
+    </section>
+
+    <section id="screen-game" class="screen hidden game-screen">
+      <header class="game-hud">
+        <div class="hud-heading">
+          <p class="brand-mini">BUDAYA GO / GEDOGAN</p>
+          <p id="level-name" class="eyebrow">Level</p>
+        </div>
+        <h2 id="instruction" aria-live="polite">Tarik kayu pembuka.</h2>
+        <ol id="phase-rail" class="phase-rail" data-active-tool="opener" aria-label="Tahap menenun">
+          <li data-tool="opener"><span>1</span> Buka</li>
+          <li data-tool="shuttle"><span>2</span> Lintasi</li>
+          <li data-tool="pusher"><span>3</span> Padatkan</li>
+        </ol>
+        <dl class="hud-stats">
+          <div><dt>Baris</dt><dd><strong id="row-count">0 / 6</strong></dd></div>
+          <div><dt>Skor</dt><dd><strong id="score-value">0</strong></dd></div>
+          <div><dt>Rapat</dt><dd><strong id="quality-value">0%</strong></dd></div>
+          <div><dt>Runtun</dt><dd><strong id="combo-value">0</strong></dd></div>
+        </dl>
+        <nav class="header-actions" aria-label="Kontrol sesi">
+          <button id="btn-hint" type="button" class="hint-toggle" aria-pressed="false" aria-label="Tampilkan petunjuk panjang" title="Tampilkan petunjuk">?</button>
+          <button id="btn-restart" type="button" class="quiet" data-sound="none">Ulangi</button>
+          <button id="btn-menu" type="button" class="quiet" data-sound="none">Peta</button>
+        </nav>
+      </header>
+
+      <p id="action-feedback" class="action-feedback" aria-live="polite">Mulai dari kayu pembuka.</p>
+      <div class="loom-progress" role="presentation"><div id="progress-fill"></div></div>
+
+      <div class="stage">
+        <div class="canvas-wrap">
+          <div class="canvas-frame">
+            <canvas id="loom-canvas" width="1280" height="720" data-sound="none" aria-label="Alat tenun Gedogan" aria-describedby="instruction"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-tray" aria-labelledby="thread-title">
+         <h2 id="thread-title">Warna dasar kain</h2>
+        <div id="palette" class="palette"></div>
+        <p id="active-tool-note" class="active-tool-note">Alat aktif: kayu pembuka.</p>
+        <p id="assumption-note" class="assumption-note">Simulasi disederhanakan. Detail alat dapat berbeda tiap daerah.</p>
+      </aside>
+    </section>
+
+    <section id="screen-result" class="screen hidden result-screen">
+      <div class="result-sheet">
+        <p class="eyebrow">Kain selesai</p>
+        <h2 id="result-status">Kain selesai.</h2>
+        <canvas id="result-fabric" width="1280" height="360" aria-label="Kain yang dihasilkan pemain"></canvas>
+        <dl class="result-grid">
+          <div><dt>Skor</dt><dd><strong id="result-score">0</strong></dd></div>
+          <div><dt>Rapat</dt><dd><strong id="result-quality">0%</strong></dd></div>
+          <div><dt>Tepat</dt><dd><strong id="result-accuracy">0%</strong></dd></div>
+          <div><dt>Panjang</dt><dd><strong id="result-rows">0 baris</strong></dd></div>
+          <div class="result-last"><dt>Skor aksi terakhir</dt><dd><strong id="result-last-score">+0</strong></dd></div>
+        </dl>
+        <div class="result-actions">
+          <button id="btn-next-level" type="button" class="primary" data-sound="none">Lanjut misi</button>
+          <button id="btn-result-menu" type="button" class="quiet" data-sound="none">Kembali ke peta</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-help" class="screen hidden reading-screen">
+      <div class="reading-sheet">
+        <p class="eyebrow">Cara main</p>
+        <h2>Tiga gerakan, satu baris</h2>
+        <ol class="steps-list">
+          <li>Tarik <strong>kayu pembuka</strong> ke bawah sampai garis target.</li>
+          <li>Seret <strong>pembawa benang</strong> dari tepi kiri sampai tepi kanan alat.</li>
+          <li>Tekan <strong>papan pemadat</strong> ke bawah sampai garis target.</li>
+          <li>Pilih warna dasar kain. Motif muncul saat benang melintas dan menetap setelah dipadatkan. Ulangi untuk menambah baris.</li>
+        </ol>
+        <p class="fineprint">Tombol <strong>?</strong> di kanan atas menampilkan petunjuk panjang. Tanpa tombol itu, hanya alat aktif yang diberi cue.</p>
+        <button id="btn-close-help" type="button" class="primary" data-sound="close">Tutup</button>
+      </div>
+    </section>
+
+    <section id="screen-encyclopedia" class="screen hidden reading-screen">
+      <div class="reading-sheet">
+        <p class="eyebrow">Kosakata alat</p>
+        <h2>Nama alat &amp; sumber</h2>
+        <dl class="terms">
+          <dt>Gedog / Gendong</dt><dd>Alat tenun tanpa mesin. Penenun duduk berselonjor.</dd>
+          <dt>Benang lurus</dt><dd>Benang yang dipasang dari kiri ke kanan. Disebut juga benang lungsi.</dd>
+          <dt>Benang warna</dt><dd>Benang yang diseret melintang. Disebut juga benang pakan.</dd>
+          <dt>Celah benang</dt><dd>Ruang di antara benang lurus. Disebut juga mulut lungsi.</dd>
+          <dt>Kayu pembuka</dt><dd>Kayu yang ditarik untuk membuka celah benang.</dd>
+          <dt>Pembawa benang</dt><dd>Alat untuk membawa benang warna melintang.</dd>
+          <dt>Penekan benang</dt><dd>Papan untuk merapatkan benang agar menjadi kain.</dd>
+          <dt>Variasi</dt><dd>Nama alat dapat berbeda di tiap daerah.</dd>
+        </dl>
+        <p class="fineprint">Sumber tercantum dalam <code>documentation/RESEARCH_GEDOGAN.md</code>. Ini catatan proyek, bukan validasi lapangan komunitas.</p>
+        <button id="btn-close-encyclopedia" type="button" class="primary" data-sound="close">Tutup</button>
+      </div>
+    </section>
+
+    <div id="minigame-overlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="minigame-title">
+      <div class="modal" id="minigame-modal" tabindex="-1">
+        <p class="eyebrow">Tantangan singkat</p>
+        <h2 id="minigame-title">Minigame</h2>
+        <p id="minigame-instruction">Ikuti petunjuk.</p>
+        <div id="minigame-body"></div>
+        <p id="minigame-feedback" class="mini-feedback" aria-live="polite"></p>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

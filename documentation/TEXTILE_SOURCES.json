@@ -1,0 +1,229 @@
+{
+  "taskId": "GEDOGAN-MOTIF-20261127",
+  "entries": [
+    {
+      "islandId": "sumatera",
+      "sourcePath": "Assets/kain tenun/Sumatera/Songket Palembang/vector-tenun-songket palembang.png",
+      "sourceSha256": "277a5709079a2676af592d1c9967b2d6fbcc422059eb85482cd808a61d1720b6",
+      "sourceBytes": 2942086,
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "assetPath": "assets/textiles/sumatera.webp",
+      "sha256": "210e77ec2c11ab729e189f1666485ac2abd7649ba9fa884b6dbb973c10440758",
+      "bytes": 275292,
+      "dimensions": [
+        1023,
+        576
+      ],
+      "sourceBaseRgb": [
+        139,
+        10,
+        74
+      ],
+      "runtimeBaseRgb": [
+        139,
+        10,
+        74
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "jawa",
+      "sourcePath": "Assets/kain tenun/Jawa/Lurik/vector-Tenun-lurik.png",
+      "sourceSha256": "f2386dca10b6d40da0297fef21a0d7640a63c16670e54a93d51a38d35c7c293d",
+      "sourceBytes": 1190244,
+      "sourceDimensions": [
+        1672,
+        941
+      ],
+      "assetPath": "assets/textiles/jawa.webp",
+      "sha256": "deed0ff91f9dfb8c1ecfba27e5ce63145511f1f5aa68011979a01e40da52a51c",
+      "bytes": 11660,
+      "dimensions": [
+        1023,
+        576
+      ],
+      "sourceBaseRgb": [
+        74,
+        39,
+        25
+      ],
+      "runtimeBaseRgb": [
+        74,
+        39,
+        25
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "bali",
+      "sourcePath": "Assets/kain tenun/Bali/Endek/vector-Tenun-Endek-1024x724.png",
+      "sourceSha256": "d4d061494a70ff404ec5ac16b126bc7369ce7f310f9a06d46f1868798611f92b",
+      "sourceBytes": 1587944,
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "assetPath": "assets/textiles/bali.webp",
+      "sha256": "aaa312188d5268ff3ea2e268bab6cabd187d24db47e8aee0d7477e3b5254d14c",
+      "bytes": 87906,
+      "dimensions": [
+        1023,
+        576
+      ],
+      "sourceBaseRgb": [
+        131,
+        30,
+        34
+      ],
+      "runtimeBaseRgb": [
+        131,
+        30,
+        34
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "nusa-tenggara",
+      "sourcePath": "Assets/kain tenun/Nusa Tenggara/Sasak Lombok/vector-tenun-sasak lombok.png",
+      "sourceSha256": "7023ebb8b641c73f68a2d5ca9e99b95abf9fc4322ec73089ab50a772b32ff4d0",
+      "sourceBytes": 2218024,
+      "sourceDimensions": [
+        1671,
+        941
+      ],
+      "assetPath": "assets/textiles/nusa-tenggara.webp",
+      "sha256": "4fca11f882d137275038c9756999d0d1859dd9132e976f7019f56f60dde824e3",
+      "bytes": 234338,
+      "dimensions": [
+        1023,
+        576
+      ],
+      "sourceBaseRgb": [
+        250,
+        189,
+        14
+      ],
+      "runtimeBaseRgb": [
+        19,
+        19,
+        19
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "kalimantan",
+      "sourcePath": "Assets/kain tenun/Kalimantan/Kain Doyo/vector-tenun-kain doyo.png",
+      "sourceSha256": "ef309732757ff326479e97695056ba8c5209b7adcfa413f1cf49f4863b7d0560",
+      "sourceBytes": 1799159,
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "assetPath": "assets/textiles/kalimantan.webp",
+      "sha256": "820dbe40b59ade706c11ba862aad985a99fbab015a00a7dd00085034f83055a4",
+      "bytes": 41896,
+      "dimensions": [
+        1024,
+        512
+      ],
+      "sourceBaseRgb": [
+        4,
+        65,
+        106
+      ],
+      "runtimeBaseRgb": [
+        4,
+        65,
+        106
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "sulawesi",
+      "sourcePath": "Assets/kain tenun/Sulawesi/Lipa Sabbe/vector-tenun-lipa sabbe.png",
+      "sourceSha256": "5d0c0e2685cbc277b42066ecafd2bd533d06c93d7326c791773eae5bbafb80dd",
+      "sourceBytes": 1473387,
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "assetPath": "assets/textiles/sulawesi.webp",
+      "sha256": "1ae413e36fd1407057edbb4c1b31050823b72b827041a418a06b55cc86d5798c",
+      "bytes": 50184,
+      "dimensions": [
+        1024,
+        512
+      ],
+      "sourceBaseRgb": [
+        213,
+        27,
+        128
+      ],
+      "runtimeBaseRgb": [
+        252,
+        150,
+        191
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    },
+    {
+      "islandId": "maluku",
+      "sourcePath": "Assets/kain tenun/Maluku/Tanimbar/vector-tenun-tanimbar.png",
+      "sourceSha256": "ef6842b164a3f22b186387604e47e169700fa247ade5f0d0328261d0c95aaf72",
+      "sourceBytes": 1505200,
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "assetPath": "assets/textiles/maluku.webp",
+      "sha256": "d8200e52a5bc79d2977f0b05de05197867ba1941a4b07f23b52aa6db044f24cb",
+      "bytes": 61664,
+      "dimensions": [
+        1024,
+        512
+      ],
+      "sourceBaseRgb": [
+        17,
+        20,
+        23
+      ],
+      "runtimeBaseRgb": [
+        17,
+        20,
+        23
+      ],
+      "creator": null,
+      "sourceUrl": null,
+      "license": "UNKNOWN",
+      "permissionEvidence": "User explicitly requested local integration and GitHub push; third-party rights not independently verified.",
+      "modification": "Resized to at most 1024x576 and encoded WebP quality 88. Runtime removes the dominant background for player-selected base colors."
+    }
+  ]
+}

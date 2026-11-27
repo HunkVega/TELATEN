@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="fabric-maluku-title fabric-maluku-desc">
+  <title id="fabric-maluku-title">Maluku project-generated geometric weave study</title>
+  <desc id="fabric-maluku-desc">Project-generated geometric weave pattern; not a historical artifact.</desc>
+  <metadata>SIAP-NDAN project-generated original; not a historical artifact.</metadata>
+  <rect x="0" y="0" width="640" height="240" fill="#D89B2B"/>
+  <rect x="0" y="0" width="640" height="28" fill="#2F1B14"/>
+  <rect x="0" y="212" width="640" height="28" fill="#2F1B14"/>
+  <rect x="0" y="38" width="640" height="8" fill="#F3E7CF"/>
+  <rect x="0" y="194" width="640" height="8" fill="#A44A2C"/>
+  <rect x="12" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="92" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="172" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="252" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="332" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="412" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="492" y="52" width="8" height="136" fill="#173E5A"/>
+  <rect x="572" y="52" width="8" height="136" fill="#173E5A"/>
+  <polygon points="46,74 76,112 46,150 16,112" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M24 112 L46 82 L68 112" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M24 112 L46 142 L68 112" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="132,86 168,128 132,170 96,128" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M104 128 L132 94 L160 128" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M104 128 L132 162 L160 128" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="218,74 248,120 218,166 188,120" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M196 120 L218 82 L240 120" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M196 120 L218 158 L240 120" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="286,74 322,112 286,150 250,112" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M258 112 L286 82 L314 112" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M258 112 L286 142 L314 112" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="372,86 402,128 372,170 342,128" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M350 128 L372 94 L394 128" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M350 128 L372 162 L394 128" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="458,74 494,120 458,166 422,120" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M430 120 L458 82 L486 120" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M430 120 L458 158 L486 120" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="526,74 556,112 526,150 496,112" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M504 112 L526 82 L548 112" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M504 112 L526 142 L548 112" fill="none" stroke="#A44A2C" stroke-width="4"/>
+  <polygon points="612,86 648,128 612,170 576,128" fill="#6E5B45" stroke="#173E5A" stroke-width="4"/>
+  <path d="M584 128 L612 94 L640 128" fill="none" stroke="#F3E7CF" stroke-width="4"/>
+  <path d="M584 128 L612 162 L640 128" fill="none" stroke="#A44A2C" stroke-width="4"/>
+</svg>
